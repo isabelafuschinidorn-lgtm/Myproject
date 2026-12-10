@@ -44,6 +44,9 @@ footer {
     border-radius: 300px;
     padding: 5px;
 }
+.nav-link {
+color:var(--bege);
+}
 .cart {
     display: flex;
     flex-direction: column;

@@ -37,7 +37,7 @@ footer {
 .navbar {
     background-color:var(--vinho);
 }
-.nav-link {
+.nav-item {
 color:var(--bege);
 }
 .inicio {

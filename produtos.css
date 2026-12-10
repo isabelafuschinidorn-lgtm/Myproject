@@ -39,7 +39,7 @@ footer {
     background-color:var(--vinho);
     height: 10vh;
 }
-.nav-link {
+.nav-item {
 color:var(--bege);
 }
 .prod {

@@ -39,6 +39,9 @@ footer {
     background-color:var(--vinho);
     height: 10vh;
 }
+.nav-link {
+color:var(--bege);
+}
 .prod {
     color:var(--vinho);
     font-size: 30px;

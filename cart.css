@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root {
+    --vinho:#4B171D;
+    --bordo:#792F38;
+    --rosa:#B77F7D;
+    --bege:#F5E6DC;
+    --marrom:#98736B;
+}
+body {
+    min-height: 100vh;
+    display: grid;
+
+    grid-template-columns:1fr 1fr;
+    grid-template-rows: 5vh 1fr 10vh;
+
+    grid-template-areas:
+    "header header"
+    "main main"
+    "footer footer";
+    font-family: "Poppins", sans-serif;
+}
+header {
+    grid-area: header;
+    background-color: var(--vinho);
+    text-align: center;
+        position: sticky;
+        top: 0;
+}
+main {
+    grid-area: main;
+    background-color: var(--bege);
+    padding: 15px;
+}
+footer {
+    grid-area: footer;
+    background-color: var(--vinho);
+}
+.navbar {
+    background-color:var(--vinho);
+}
+.logonav {
+    width: 30px;
+    height: 30px;
+    border-radius: 300px;
+    padding: 5px;
+}
+.cart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap:10px;
+    height: 80%;
+    padding: 15px;
+    border-radius: 20px;
+    margin-top: 30px;
+    background-color: var(--bege);
+    box-shadow: 0 4px 15px var(--rosa);
+
+}
+.lista {
+    list-style: none;
+    text-align:center; 
+}
+.lista2 {
+    color:var(--rosa);
+    min-width: 150px;
+}
+.mycart {
+  color:var(--vinho);  
+}
+.total {
+    color:var(--vinho);
+}
+.clean {
+    background-color: var(--rosa);
+    border-radius: 20px;
+    max-width: 250px;
+}
+.remove {
+    background-color: var(--rosa);
+    border-radius: 20px;
+}
+.info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.drawer {
+    background-color: var(--vinho);
+}
+@media screen and (min-width: 576px) and (max-width:768px)
+{
+    .cart {
+    display: flex;
+    flex-direction: column;
+    text-align:center;
+    align-items:center ;
+    gap:10px;
+    padding: 15px;
+    border-radius: 20px;
+    margin-top: 30px;
+    background-color: var(--bege);
+    box-shadow: 0 4px 15px var(--rosa);
+
+}
+.lista {
+    list-style: none;
+    text-align:center; 
+}
+}
+
+@media screen and (min-width: 768px) and (max-width:5000px)
+{
+    .cart {
+    display: flex;
+    flex-direction: column;
+    text-align:center;
+    align-items:center ;
+    gap:10px;
+    padding: 15px;
+    border-radius: 20px;
+    margin-top: 50px;
+    background-color: var(--bege);
+    box-shadow: 0 4px 15px var(--rosa);
+
+}
+.lista{
+    list-style: none;
+    text-align:center; 
+}
+}

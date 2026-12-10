@@ -37,6 +37,9 @@ footer {
 .navbar {
     background-color:var(--vinho);
 }
+.nav-link {
+color:var(--bege);
+}
 .inicio {
     display: flex;
     flex-direction: column;
